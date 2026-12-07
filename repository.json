@@ -8,7 +8,7 @@
       "email": "tafa.andet@googlemail.com"
     }
   ],
-  "generatedAt": "2026-12-07T17:39:30Z",
+  "generatedAt": "2026-12-07T18:05:04Z",
   "tools": [
     {
       "id": "browser",
@@ -121,7 +121,7 @@
     },
     {
       "id": "namako",
-      "currentVersionId": "0.0.459",
+      "currentVersionId": "0.0.461",
       "versions": [
         {
           "authors": [
@@ -131,7 +131,7 @@
             }
           ],
           "license": "Proprietary",
-          "versionId": "0.0.459",
+          "versionId": "0.0.461",
           "name": "Namako",
           "description": "Finds and documents illegal streams for rights holders: who you act for, what you protect, and — in the next steps — platforms to watch, evidence and takedown notices.",
           "requires": [
@@ -140,7 +140,7 @@
               "minVersion": "0.0.282"
             }
           ],
-          "version": "0.0.459",
+          "version": "0.0.461",
           "releasedAt": "2026-12-07",
           "minAppVersion": "0.0.4",
           "packages": [
@@ -148,29 +148,29 @@
               "os": "darwin",
               "arch": "arm64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-darwin-arm64.zip",
-              "sha256": "1729374b3fbf52f3460fb473e51ee7130d7bcba5dd3cfa6720d82bb63b92121d",
-              "sizeBytes": 12280746
+              "sha256": "9017cde1dd54850d6a12083d80c598c7412fce4d28e7a3807a3bd8295727a197",
+              "sizeBytes": 12280499
             },
             {
               "os": "linux",
               "arch": "amd64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-linux-amd64.zip",
-              "sha256": "f145ae3e76df4415d8a019f24ec6a76a05f404c7cb3c6ef64ac9c8351691e886",
-              "sizeBytes": 12417306
+              "sha256": "57067e70344ee6bf28d1ce298aa7f6f8d4ff924fb915a3387fcae34ed8ec2a2d",
+              "sizeBytes": 12417310
             },
             {
               "os": "linux",
               "arch": "arm64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-linux-arm64.zip",
-              "sha256": "975444d6dc74d0c1739074e757787d29e2d0577ff9988cc3aabc42df57409e1a",
-              "sizeBytes": 11597409
+              "sha256": "e07e749f79d01548b5815fe2c9d8787d1ec3440fc758a969edbfd0fadc1d71fe",
+              "sizeBytes": 11598141
             },
             {
               "os": "windows",
               "arch": "amd64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-windows-amd64.zip",
-              "sha256": "524017dcde6e102f6125609f7533bc24676e05e9037a82b2478be684acd8b19a",
-              "sizeBytes": 12758936
+              "sha256": "4305959cbcf6188b7a7c60fdf191c41760c423ec3dcc021245c5f03ca6032be7",
+              "sizeBytes": 12762559
             }
           ]
         }
