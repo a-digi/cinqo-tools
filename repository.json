@@ -8,11 +8,11 @@
       "email": "tafa.andet@googlemail.com"
     }
   ],
-  "generatedAt": "2026-12-06T23:04:25Z",
+  "generatedAt": "2026-12-07T11:13:41Z",
   "tools": [
     {
       "id": "browser",
-      "currentVersionId": "0.0.279",
+      "currentVersionId": "0.0.282",
       "versions": [
         {
           "authors": [
@@ -22,39 +22,39 @@
             }
           ],
           "license": "Proprietary",
-          "versionId": "0.0.279",
+          "versionId": "0.0.282",
           "name": "Browser",
           "description": "Opens and reads web pages for the other tools with Chrome; shows a window when a site asks you to prove you are human.",
-          "version": "0.0.279",
-          "releasedAt": "2026-12-06",
+          "version": "0.0.282",
+          "releasedAt": "2026-12-07",
           "packages": [
             {
               "os": "darwin",
               "arch": "arm64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/browser/versions/tool-browser-darwin-arm64.zip",
-              "sha256": "9b792d19c2a39af3efa5e852b26f29c73ac539b7734e38c8d97fa10bbeddb680",
-              "sizeBytes": 46319100
+              "sha256": "5cfc8fc1a6dbbc6313bb4bc4f0b0550809c0123f77af3b27f04d1aaddf4714f0",
+              "sizeBytes": 46373525
             },
             {
               "os": "linux",
               "arch": "amd64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/browser/versions/tool-browser-linux-amd64.zip",
-              "sha256": "dba56ff3a047a82179f4f445fc587ca001c384d1250a0513ca80b1150c367c82",
-              "sizeBytes": 46294551
+              "sha256": "7be7e2ca261f45c0c913f310bb4cc24fc9284adaee2a3f27d264966afd867fe6",
+              "sizeBytes": 46339871
             },
             {
               "os": "linux",
               "arch": "arm64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/browser/versions/tool-browser-linux-arm64.zip",
-              "sha256": "82a52283a58729afbe1dead03a8afe533d95c61a2003bc997ee17150d35cccba",
-              "sizeBytes": 44105639
+              "sha256": "af2eddcb70164fa6a186fdfd2e00d39f7b366838d818afaef977ab1e28923473",
+              "sizeBytes": 44149916
             },
             {
               "os": "windows",
               "arch": "amd64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/browser/versions/tool-browser-windows-amd64.zip",
-              "sha256": "e65519b79c80f12ab197c85adbd5f424048f9d1a5b574967e118202eab0f33b9",
-              "sizeBytes": 30923778
+              "sha256": "348516281f0589d4a3f4206882b1e59de88a2f8ccde03e591cca833f70ac91d1",
+              "sizeBytes": 30966675
             }
           ]
         }
@@ -121,7 +121,7 @@
     },
     {
       "id": "namako",
-      "currentVersionId": "0.0.446",
+      "currentVersionId": "0.0.458",
       "versions": [
         {
           "authors": [
@@ -131,46 +131,46 @@
             }
           ],
           "license": "Proprietary",
-          "versionId": "0.0.446",
+          "versionId": "0.0.458",
           "name": "Namako",
           "description": "Finds and documents illegal streams for rights holders: who you act for, what you protect, and — in the next steps — platforms to watch, evidence and takedown notices.",
           "requires": [
             {
               "id": "browser",
-              "minVersion": "0.0.279"
+              "minVersion": "0.0.282"
             }
           ],
-          "version": "0.0.446",
-          "releasedAt": "2026-12-06",
+          "version": "0.0.458",
+          "releasedAt": "2026-12-07",
           "minAppVersion": "0.0.4",
           "packages": [
             {
               "os": "darwin",
               "arch": "arm64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-darwin-arm64.zip",
-              "sha256": "f56a40eebbf320c38d84781abc2bd29a714f368cc72f6f38dc7ac039b0462e1c",
-              "sizeBytes": 12160838
+              "sha256": "da5132e9819f8209c388c54e6c45f80d6c22eccb1dce5381d9384c71ab9608b9",
+              "sizeBytes": 12244348
             },
             {
               "os": "linux",
               "arch": "amd64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-linux-amd64.zip",
-              "sha256": "3da5a0854fd4c155065d2b0ddd99f84a00aae7c4841f97824a213ca38d925c78",
-              "sizeBytes": 12296448
+              "sha256": "a2a1792b364e7b04532ea48adbd1f183e178137dfd09d059245a0d6369944f91",
+              "sizeBytes": 12382622
             },
             {
               "os": "linux",
               "arch": "arm64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-linux-arm64.zip",
-              "sha256": "39816e87832a718b537b90ddb163b4fe4ac0b7e5d348d878fa200480db585710",
-              "sizeBytes": 11491330
+              "sha256": "1f73f81fabcaaf0d22872894a1a2a3058ce58eec69341ec3eba19a68d1ac9e44",
+              "sizeBytes": 11567981
             },
             {
               "os": "windows",
               "arch": "amd64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-windows-amd64.zip",
-              "sha256": "0d1f8829499d824cfe6dd34bc62960456095d18048d7dd3eaf7dbb550aa808db",
-              "sizeBytes": 12636267
+              "sha256": "902e7e2952d53af315feb73b0fc6e2bdb9559d094162c064f5604d9bc45b5e62",
+              "sizeBytes": 12727349
             }
           ]
         }
