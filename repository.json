@@ -8,7 +8,7 @@
       "email": "tafa.andet@googlemail.com"
     }
   ],
-  "generatedAt": "2026-12-07T20:11:27Z",
+  "generatedAt": "2026-12-09T14:52:35Z",
   "tools": [
     {
       "id": "browser",
@@ -120,8 +120,59 @@
       ]
     },
     {
+      "id": "cineland",
+      "currentVersionId": "0.0.24",
+      "versions": [
+        {
+          "authors": [
+            {
+              "name": "Anes Detit",
+              "email": "tafa.andet@googlemail.com"
+            }
+          ],
+          "license": "LicenseRef-Non-Commercial",
+          "versionId": "0.0.24",
+          "name": "CineLand",
+          "description": "Keeps the free IMDb datasets as small local databases, one per dataset, and lets you search them. Non-commercial: every installation downloads the data from IMDb itself.",
+          "version": "0.0.24",
+          "releasedAt": "2026-12-09",
+          "minAppVersion": "0.0.4",
+          "packages": [
+            {
+              "os": "darwin",
+              "arch": "arm64",
+              "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/cineland/versions/tool-cineland-darwin-arm64.zip",
+              "sha256": "34f42340477822bd6a68e9fb42c9f033361eb45a682f84014291184516146920",
+              "sizeBytes": 10341031
+            },
+            {
+              "os": "linux",
+              "arch": "amd64",
+              "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/cineland/versions/tool-cineland-linux-amd64.zip",
+              "sha256": "3c07ac21034592967264a8e059365a531e840e6c0cf501ba4bc74e4252f0b505",
+              "sizeBytes": 10517852
+            },
+            {
+              "os": "linux",
+              "arch": "arm64",
+              "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/cineland/versions/tool-cineland-linux-arm64.zip",
+              "sha256": "cdded9576fe975a5da7da9feee31e6782cc232d1f919d9a7a3d8f8cc803c0b34",
+              "sizeBytes": 9836932
+            },
+            {
+              "os": "windows",
+              "arch": "amd64",
+              "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/cineland/versions/tool-cineland-windows-amd64.zip",
+              "sha256": "9fc5a5f58577caa1a4edbdd6ef714c5a8b829282b834e8c7a81d6a8046bcf562",
+              "sizeBytes": 10787960
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "namako",
-      "currentVersionId": "0.0.492",
+      "currentVersionId": "0.0.507",
       "versions": [
         {
           "authors": [
@@ -131,7 +182,7 @@
             }
           ],
           "license": "Proprietary",
-          "versionId": "0.0.492",
+          "versionId": "0.0.507",
           "name": "Namako",
           "description": "Finds and documents illegal streams for rights holders: who you act for, what you protect, and — in the next steps — platforms to watch, evidence and takedown notices.",
           "requires": [
@@ -140,37 +191,37 @@
               "minVersion": "0.0.282"
             }
           ],
-          "version": "0.0.492",
-          "releasedAt": "2026-12-07",
+          "version": "0.0.507",
+          "releasedAt": "2026-12-09",
           "minAppVersion": "0.0.4",
           "packages": [
             {
               "os": "darwin",
               "arch": "arm64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-darwin-arm64.zip",
-              "sha256": "5c1168138ed8d35bad9d1eee7997da098fc96cedd7d5179e4aed5337b885d2cd",
-              "sizeBytes": 12295521
+              "sha256": "69c46419180f96049dba3a735dbce4763666d38d9b3818814f5746ad7b87e0b9",
+              "sizeBytes": 12369171
             },
             {
               "os": "linux",
               "arch": "amd64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-linux-amd64.zip",
-              "sha256": "7c4fc5f33715c9e6348fd3ec3bae90ca277a28d3e6dbd9ede7ab855ca83f918d",
-              "sizeBytes": 12435037
+              "sha256": "30d0842bf27a8be4980f8780922f22296eaa6cab04f86de8e2ec5e871a1604a7",
+              "sizeBytes": 12509988
             },
             {
               "os": "linux",
               "arch": "arm64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-linux-arm64.zip",
-              "sha256": "ea059d39c1c83c2daa240fbe0a75292a49b81d1889aaa3b3fbf4d6524815d030",
-              "sizeBytes": 11617203
+              "sha256": "1f624479f26482927ecbe151d804fa45b582b4afc45bfa7353a941d89c14d58b",
+              "sizeBytes": 11683503
             },
             {
               "os": "windows",
               "arch": "amd64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/namako/versions/tool-namako-windows-amd64.zip",
-              "sha256": "e113914fe3709e4d48b835c2006be9dd2c910d893b9ff4808f5cc92227f557b6",
-              "sizeBytes": 12776355
+              "sha256": "bfca3430cb646126ae127f59f456457a8a1214adadaa3b018a1c25479b3fa744",
+              "sizeBytes": 12846598
             }
           ]
         }
