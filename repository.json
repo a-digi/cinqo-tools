@@ -8,7 +8,7 @@
       "email": "tafa.andet@googlemail.com"
     }
   ],
-  "generatedAt": "2026-12-10T11:23:16Z",
+  "generatedAt": "2026-12-10T11:38:38Z",
   "tools": [
     {
       "id": "browser",
@@ -121,7 +121,7 @@
     },
     {
       "id": "cineland",
-      "currentVersionId": "0.0.30",
+      "currentVersionId": "0.0.31",
       "versions": [
         {
           "authors": [
@@ -131,10 +131,10 @@
             }
           ],
           "license": "LicenseRef-Non-Commercial",
-          "versionId": "0.0.30",
+          "versionId": "0.0.31",
           "name": "CineLand",
           "description": "Keeps the free IMDb datasets as small local databases, one per dataset, and lets you search them. Non-commercial: every installation downloads the data from IMDb itself.",
-          "version": "0.0.30",
+          "version": "0.0.31",
           "releasedAt": "2026-12-10",
           "minAppVersion": "0.0.5",
           "packages": [
@@ -142,29 +142,29 @@
               "os": "darwin",
               "arch": "arm64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/cineland/versions/tool-cineland-darwin-arm64.zip",
-              "sha256": "c8aec69efda6ba62e5c9e55d27d85b227c0fa1e895138871b66db0f0622a61c0",
-              "sizeBytes": 10383263
+              "sha256": "0435a48a919d44c7ca620e021cf930c2424a1cca76b1c5271d8a7aad599cd4d4",
+              "sizeBytes": 10385763
             },
             {
               "os": "linux",
               "arch": "amd64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/cineland/versions/tool-cineland-linux-amd64.zip",
-              "sha256": "4d864be2c7e05a00f08be31216b3de3712f9219e72f387a2445f39d73b92ca74",
-              "sizeBytes": 10563566
+              "sha256": "93e765a05ce64c3382ddffdcef38d0ea134d26ff3f06e4425a38bb04f105fe2d",
+              "sizeBytes": 10565532
             },
             {
               "os": "linux",
               "arch": "arm64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/cineland/versions/tool-cineland-linux-arm64.zip",
-              "sha256": "858e706b203ca4e1aaa98181ca20866fd0cf30d5ad55aab842ee989801415e83",
-              "sizeBytes": 9879748
+              "sha256": "6c55377cc1015db643a63d6557068c121c05bddd36dd149c6747460736ad13b1",
+              "sizeBytes": 9881753
             },
             {
               "os": "windows",
               "arch": "amd64",
               "url": "https://raw.githubusercontent.com/a-digi/cinqo-tools/main/cineland/versions/tool-cineland-windows-amd64.zip",
-              "sha256": "ef73b9da39b39d9977eab7896626bad356d757c5c2ca7ecff7998cef597264b9",
-              "sizeBytes": 10838124
+              "sha256": "e55cf3b4648607e35a464e952583081b6539c18a06a5366c655b84748bbabad6",
+              "sizeBytes": 10839734
             }
           ]
         }
